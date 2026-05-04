@@ -1,0 +1,26 @@
+html{
+    font-size: 16px;
+}
+
+body{
+    margin: 0;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+h1{
+    font-size: 150px;
+    color: blueviolet;
+}
+
+div{
+    width:  299px;
+    height: 299px;
+    background-color: blue;
+}
